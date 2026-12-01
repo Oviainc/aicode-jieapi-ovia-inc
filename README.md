@@ -1,3 +1,33 @@
+![Ovia Inc — AiCode home screen on Android: the AI chat interface with code generation and Markdown rendering, from the upstream repository's own screenshots](docs/screenshots/home.png)
+
+## Ovia Inc — AiCode fork
+
+This repository is a fork of [jieapi/AiCode](https://github.com/jieapi/AiCode), held in the Ovia Inc collection for evaluation. Modifications by Ovia Inc: this header (Ovia section, story, and reference note), added December 2026 as part of the aicode fork pass. Upstream code and content are otherwise unchanged from the fork point, except where a later commit says so. All credit for the project belongs to the upstream authors and contributors; the licence is GPL-3.0, as recorded in the upstream repository.
+
+### What this is
+
+AiCode is a general-purpose AI coding agent that runs on Android, written in Kotlin. It packs a complete Linux development environment into a phone: a built-in Alpine Linux container (Termux and PRoot based) with a terminal, where the agent can read and write files, run shell commands and run builds on the device itself. It can also switch its execution backend to a remote SSH server, which turns the phone into a mobile workstation for a project hosted elsewhere. The app ships no model and binds to no vendor: it speaks the OpenAI, Anthropic and Gemini protocol families plus custom providers, with models, keys and endpoints configured by the user, including multi-key rotation. Its own README documents the agent toolset (file editing, shell execution, background terminals, code and web search, image recognition, task lists), streaming output with Markdown rendering and automatic context compression, parallel sub-agents, three permission modes (BUILD for normal development, PLAN as a read-only mode where the tool layer blocks writes, AUTO with approvals waived), checkpoints with one-tap rollback of code or conversation, skills and long-term memory, MCP connections over stdio and HTTP, a plugin system in preview, an integrated Git client with visual history, a code editor with syntax highlighting, and SFTP/FTP workspace sync. System requirement as stated upstream: Android 8.0 or later.
+
+### Story
+
+Nearly every coding agent assumes a desk: a laptop, a big screen, a developer already seated. AiCode starts from the opposite end. The whole environment, agent, terminal, editor and Git, fits on the phone that a technician, an inspector or a founder already carries into the field, and the same app can reach back over SSH to a server when the real project lives there. That shape is why the fork sits in this collection. OVIA work in managed agent operations keeps meeting people whose work happens away from desks, and a phone-based agent with a genuine local environment is the most complete attempt so far at putting agent capability in their hands. We forked jieapi/AiCode in December 2026 to evaluate it as packaging and configuration material: provider setup, permission mode defaults, skills and memory configuration, prepared once and handed over as a working field kit. The GPL-3.0 licence governs the code and stays exactly as it stands; the layer OVIA evaluates is the packaging, configuration and operating practice around the app, not any change to its licence.
+
+### What we evaluate
+
+- The on-device container workflow in practice: writing, debugging and building without leaving the phone.
+- SSH backend mode as a mobile workstation for remote projects, including the editor and Git surfaces against a remote workspace.
+- The permission modes and checkpoint rollback as a safety pattern for agent edits made away from a desk.
+- MCP extension over stdio and HTTP, and the plugin system preview, as routes to add tools without forking the app.
+- Provider configuration depth: custom endpoints, multi-key rotation and per-provider usage accounting.
+
+### Version française — section Ovia
+
+Ce dépôt est un fork de [jieapi/AiCode](https://github.com/jieapi/AiCode), conservé dans la collection Ovia Inc à des fins d'évaluation. Modifications par Ovia Inc : cet en-tête, ajouté en décembre 2026 dans le cadre du passage de forks aicode. Le code et le contenu en amont sont par ailleurs inchangés par rapport au point de fork. Tout le crédit du projet revient aux auteurs et contributeurs en amont; la licence est GPL-3.0, telle qu'enregistrée dans le dépôt en amont. Nous évaluons AiCode, un agent de codage IA complet qui fonctionne sur Android avec un environnement Linux intégré, un terminal, un éditeur de code et le support MCP, en mode local ou sur un serveur distant par SSH, comme matière d'empaquetage et de configuration pour le travail mobile et de terrain.
+
+### Versión en español — sección Ovia
+
+Este repositorio es un fork de [jieapi/AiCode](https://github.com/jieapi/AiCode), conservado en la colección de Ovia Inc con fines de evaluación. Modificaciones de Ovia Inc: este encabezado, añadido en diciembre de 2026 como parte del pase de forks aicode. El código y el contenido originales permanecen por lo demás sin cambios desde el punto de fork. Todo el crédito del proyecto corresponde a los autores y colaboradores originales; la licencia es GPL-3.0, según consta en el repositorio original. Evaluamos AiCode, un agente de codificación con IA completo que funciona en Android con un entorno Linux integrado, terminal, editor de código y soporte MCP, en modo local o sobre un servidor remoto por SSH, como material de empaquetado y configuración para el trabajo móvil y de campo.
+
 <p align="center">
   <img src="docs/icon.webp" width="112" alt="AiCode" />
   <h1 align="center">AiCode</h1>
