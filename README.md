@@ -20,11 +20,11 @@ Nearly every coding agent assumes a desk: a laptop, a big screen, a developer al
 - MCP extension over stdio and HTTP, and the plugin system preview, as routes to add tools without forking the app.
 - Provider configuration depth: custom endpoints, multi-key rotation and per-provider usage accounting.
 
-### Version française — section Ovia
+### Version française: section Ovia
 
 Ce dépôt est un fork de [jieapi/AiCode](https://github.com/jieapi/AiCode), conservé dans la collection Ovia Inc à des fins d'évaluation. Modifications par Ovia Inc : cet en-tête, ajouté en décembre 2026 dans le cadre du passage de forks aicode. Le code et le contenu en amont sont par ailleurs inchangés par rapport au point de fork. Tout le crédit du projet revient aux auteurs et contributeurs en amont; la licence est GPL-3.0, telle qu'enregistrée dans le dépôt en amont. Nous évaluons AiCode, un agent de codage IA complet qui fonctionne sur Android avec un environnement Linux intégré, un terminal, un éditeur de code et le support MCP, en mode local ou sur un serveur distant par SSH, comme matière d'empaquetage et de configuration pour le travail mobile et de terrain.
 
-### Versión en español — sección Ovia
+### Versión en español: sección Ovia
 
 Este repositorio es un fork de [jieapi/AiCode](https://github.com/jieapi/AiCode), conservado en la colección de Ovia Inc con fines de evaluación. Modificaciones de Ovia Inc: este encabezado, añadido en diciembre de 2026 como parte del pase de forks aicode. El código y el contenido originales permanecen por lo demás sin cambios desde el punto de fork. Todo el crédito del proyecto corresponde a los autores y colaboradores originales; la licencia es GPL-3.0, según consta en el repositorio original. Evaluamos AiCode, un agente de codificación con IA completo que funciona en Android con un entorno Linux integrado, terminal, editor de código y soporte MCP, en modo local o sobre un servidor remoto por SSH, como material de empaquetado y configuración para el trabajo móvil y de campo.
 
@@ -82,50 +82,50 @@ AiCode 是运行在 Android 上的通用 AI Coding Agent，把一套完整的 Li
 
 | 图标 | 描述 |
 |------|------|
-| <img src="https://www.rainyun.com/favicon.ico" width="24" alt="RainYun" /> | **[雨云](https://www.rainyun.com/logins_)** — 本项目服务器赞助商，国产云服务商，主营云服务器与游戏云（Minecraft 等预装服务端一键开服），兼有裸金属物理机与对象存储，新用户优惠 |
+| <img src="https://www.rainyun.com/favicon.ico" width="24" alt="RainYun" /> | **[雨云](https://www.rainyun.com/logins_)**, 本项目服务器赞助商，国产云服务商，主营云服务器与游戏云（Minecraft 等预装服务端一键开服），兼有裸金属物理机与对象存储，新用户优惠 |
 
 ## 广告
 
 | 图标 | 描述 |
 |------|------|
-| <img src="https://www.qiniu.com/favicon.ico" width="24" alt="Qiniu" /> | **[七牛云 AI](https://s.qiniu.com/vUryau)** — 新用户注册赠 300 万 Token（2 年有效），支持 50+ 热门大模型 |
+| <img src="https://www.qiniu.com/favicon.ico" width="24" alt="Qiniu" /> | **[七牛云 AI](https://s.qiniu.com/vUryau)**, 新用户注册赠 300 万 Token（2 年有效），支持 50+ 热门大模型 |
 
 ## 功能特性
 
 ### AI Agent
 
-- **AI Agent** — 内置文件读写与编辑、Shell 执行、后台终端、代码与网页搜索、图片识别、待办清单等工具；流式输出并实时渲染 Markdown，长对话自动压缩上下文
-- **内置浏览器** — 内置多标签 WebView 浏览器，AI 可导航、点击、填表与截图，直接在网页上完成操作；支持夜间模式与本地文件预览
-- **子代理并行** — 主会话可派生独立上下文的子代理在后台并行调研、审查或对比方案，不阻塞当前对话；内置只读的 Explore 子代理，也可自定义模型、工具集与提示词
-- **三种运行模式** — BUILD 正常开发、PLAN 只读规划（工具层拦截写操作）、AUTO 免授权全放行，按信任程度切换 AI 权限
-- **检查点与撤销** — Agent 改代码前自动记录文件快照，对话中可一键回滚代码、对话或两者
-- **技能与自动记忆** — 支持全局/项目级技能（Skills）与长期记忆，AI 可跨会话复用经验与项目约定
-- **MCP 协议** — 支持连接本地（stdio）与远程（HTTP）MCP 服务器，动态扩展 AI 工具能力
-- **插件系统（预览）** — 从本地 `.zip` 或内置插件商店安装插件，一次带来技能、子代理、AI 工具、MCP 服务器、OpenAI 兼容供应商、设置页与侧栏页面、运行 hooks 等能力，统一启停与卸载；插件逻辑在容器子进程中运行，不进入 App 主进程。提供 TypeScript SDK 与模板，可自行开发（详见[插件文档](https://aicode.murk.top/guide/plugins)）
-- **工具授权与自定义提示词** — 逐工具配置授权规则，系统提示词支持用户覆盖且 App 升级不丢失
+- **AI Agent**, 内置文件读写与编辑、Shell 执行、后台终端、代码与网页搜索、图片识别、待办清单等工具；流式输出并实时渲染 Markdown，长对话自动压缩上下文
+- **内置浏览器**, 内置多标签 WebView 浏览器，AI 可导航、点击、填表与截图，直接在网页上完成操作；支持夜间模式与本地文件预览
+- **子代理并行**, 主会话可派生独立上下文的子代理在后台并行调研、审查或对比方案，不阻塞当前对话；内置只读的 Explore 子代理，也可自定义模型、工具集与提示词
+- **三种运行模式**, BUILD 正常开发、PLAN 只读规划（工具层拦截写操作）、AUTO 免授权全放行，按信任程度切换 AI 权限
+- **检查点与撤销**, Agent 改代码前自动记录文件快照，对话中可一键回滚代码、对话或两者
+- **技能与自动记忆**, 支持全局/项目级技能（Skills）与长期记忆，AI 可跨会话复用经验与项目约定
+- **MCP 协议**, 支持连接本地（stdio）与远程（HTTP）MCP 服务器，动态扩展 AI 工具能力
+- **插件系统（预览）**, 从本地 `.zip` 或内置插件商店安装插件，一次带来技能、子代理、AI 工具、MCP 服务器、OpenAI 兼容供应商、设置页与侧栏页面、运行 hooks 等能力，统一启停与卸载；插件逻辑在容器子进程中运行，不进入 App 主进程。提供 TypeScript SDK 与模板，可自行开发（详见[插件文档](https://aicode.murk.top/guide/plugins)）
+- **工具授权与自定义提示词**, 逐工具配置授权规则，系统提示词支持用户覆盖且 App 升级不丢失
 
 ### 模型与供应商
 
-- **模型无关** — 不内置模型、不绑定供应商，模型、密钥与端点自行配置
-- **协议兼容** — 兼容 OpenAI / Anthropic / Gemini 三类协议，内置多家官方预设，也支持自定义供应商，模型列表与单价可自定义
-- **多 Key 轮换** — 同一供应商可配多个 Key，按顺序或轮询自动轮换，思考强度可调
+- **模型无关**, 不内置模型、不绑定供应商，模型、密钥与端点自行配置
+- **协议兼容**, 兼容 OpenAI / Anthropic / Gemini 三类协议，内置多家官方预设，也支持自定义供应商，模型列表与单价可自定义
+- **多 Key 轮换**, 同一供应商可配多个 Key，按顺序或轮询自动轮换，思考强度可调
 
 ### 开发环境
 
-- **内置终端与容器** — 基于 Termux 与 PRoot 的本地 Linux 容器，内置 Alpine 镜像，支持导入自定义 rootfs、挂载宿主目录；终端多标签、可后台常驻
-- **远程 SSH 模式** — 把远程服务器作为执行后端，命令、文件与终端都作用于远端项目
-- **Shizuku 执行后端** — 借助 Shizuku，AI 可在宿主 Android 系统上执行 shell 与 adb 命令，用于调试或操作其他设备（需逐次授权确认）
-- **文件树与代码编辑器** — 缩进式文件树点开即进全屏编辑器，支持主流语言语法高亮与 Markdown 预览；AI 回复里的 `文件:行号` 链接可直接跳转到对应行，本地与远程 SSH 工作区都支持
-- **Git 集成** — 可视化管理状态、分支、提交历史、差异与标签，支持暂存与回退改动、署名与凭据配置
-- **工作区同步** — 支持 SFTP / FTP 同步，内置 FTP 服务端方便电脑端管理文件
+- **内置终端与容器**, 基于 Termux 与 PRoot 的本地 Linux 容器，内置 Alpine 镜像，支持导入自定义 rootfs、挂载宿主目录；终端多标签、可后台常驻
+- **远程 SSH 模式**, 把远程服务器作为执行后端，命令、文件与终端都作用于远端项目
+- **Shizuku 执行后端**, 借助 Shizuku，AI 可在宿主 Android 系统上执行 shell 与 adb 命令，用于调试或操作其他设备（需逐次授权确认）
+- **文件树与代码编辑器**, 缩进式文件树点开即进全屏编辑器，支持主流语言语法高亮与 Markdown 预览；AI 回复里的 `文件:行号` 链接可直接跳转到对应行，本地与远程 SSH 工作区都支持
+- **Git 集成**, 可视化管理状态、分支、提交历史、差异与标签，支持暂存与回退改动、署名与凭据配置
+- **工作区同步**, 支持 SFTP / FTP 同步，内置 FTP 服务端方便电脑端管理文件
 
 ### 使用体验
 
-- **平板与大屏适配** — 按窗口宽度自适应：宽屏常驻侧边栏，聊天旁并排显示代码或终端；变窄时退回单栏
-- **Token 统计** — 按渠道与模型统计用量、估算费用，可下钻查看调用明细
-- **外观与语言** — 主题明暗、预设配色、莫奈取色、自定义背景图，中英双语界面
-- **网络代理** — 支持全局代理与供应商级代理分别配置
-- **备份与还原** — 加密导出/导入供应商配置、凭据、聊天历史与工作区文件
+- **平板与大屏适配**, 按窗口宽度自适应：宽屏常驻侧边栏，聊天旁并排显示代码或终端；变窄时退回单栏
+- **Token 统计**, 按渠道与模型统计用量、估算费用，可下钻查看调用明细
+- **外观与语言**, 主题明暗、预设配色、莫奈取色、自定义背景图，中英双语界面
+- **网络代理**, 支持全局代理与供应商级代理分别配置
+- **备份与还原**, 加密导出/导入供应商配置、凭据、聊天历史与工作区文件
 
 ## 快速开始
 
@@ -160,9 +160,9 @@ AiCode 是运行在 Android 上的通用 AI Coding Agent，把一套完整的 Li
 
 ## 致谢
 
-- [OpenCode](https://github.com/anomalyco/opencode) — 终端 AI 编码工具，本项目的核心灵感来源
-- [Termux](https://github.com/termux/termux-app) — Android 终端模拟器，提供了终端组件与 PRoot 方案
-- [Kelivo](https://github.com/Chevey339/kelivo) — 跨平台 LLM 聊天客户端，AI 对话界面设计参考
+- [OpenCode](https://github.com/anomalyco/opencode), 终端 AI 编码工具，本项目的核心灵感来源
+- [Termux](https://github.com/termux/termux-app), Android 终端模拟器，提供了终端组件与 PRoot 方案
+- [Kelivo](https://github.com/Chevey339/kelivo), 跨平台 LLM 聊天客户端，AI 对话界面设计参考
 
 ## 免责声明
 
